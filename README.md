@@ -66,6 +66,8 @@ Validated that temporary local administrator access could be activated on an app
 
 [Technical Documentation (PDF)](https://github.com/guyleonchen/-Microsoft-Entra-PIM-Just-in-Time-Administration/blob/77b8cd3ea82bcefc5ec538f4cce5a28b7176de55/Lab%2013%20-%20Microsoft%20Entra%20PIM%20Just-in-Time%20Administration..pdf)
 
+---
+
 # Zero Trust BYOD (MAM + Conditional Access Enforcement)
 - Enforced App Protection Policies (MAM) for Outlook
 - Required app protection via Conditional Access for Office 365 access
@@ -77,6 +79,7 @@ Validated that temporary local administrator access could be activated on an app
 
 [Technical Documentation (PDF)](https://github.com/guyleonchen/Zero-Trust-BYOD-MAM-Conditional-Access-Enforcement-/blob/83cc92c97b2558eff910cba3d5781ae110ce9fe1/Lab12%20Zero%20Trust%20BYOD%20(MAM%20%2B%20Conditional%20Access%20Enforcement).pdf)
 
+---
 
 # Identity Security – Conditional Access (Location & Session Control)
 
@@ -94,6 +97,7 @@ Validated that temporary local administrator access could be activated on an app
 
 [Technical Documentation (PDF)](https://github.com/guyleonchen/Conditional-Access-Location-Session-Control/blob/7c3f2001dc8acf174eb748fbfbdca3f3f37476fb/Lab11%20Conditional%20Access%20(Location%20Control%20and%20Session%20Control).pdf)
 
+---
 
 # Endpoint Management – Win32 Application Deployment (Microsoft Intune)
 
@@ -107,6 +111,8 @@ Validated that temporary local administrator access could be activated on an app
 
 [Technical Documentation (PDF)](https://github.com/guyleonchen/Lab-10-Deploying-a-Win32-Application-Google-Chrome-Using-Microsoft-Intune-/blob/82fcec644f147670a92d0192bf138451dfc72add/Lab10%20Deploying%20a%20Win32%20Application%20(Google%20Chrome)%20Using%20Microsoft%20Intune.pdf)
 
+---
+
 # Endpoint Security – Microsoft Defender Attack Surface Reduction (ASR)
 
 - Created Attack Surface Reduction (ASR) policy using Microsoft Intune Endpoint Security
@@ -118,6 +124,7 @@ Validated that temporary local administrator access could be activated on an app
 
 [Technical Documentation (PDF)](https://github.com/guyleonchen/-Endpoint-Security-Microsoft-Defender-Attack-Surface-Reduction-ASR-/blob/e5247d50e3c12a9e8da63c479fef0ba5045b80e6/Lab09%20Intune%20Attack%20Surface%20Reduction.pdf)
 
+---
 
 # Endpoint Security – Microsoft Defender Firewall
 
@@ -129,6 +136,7 @@ Validated that temporary local administrator access could be activated on an app
 
 [Technical Documentation (PDF)](https://github.com/guyleonchen/Endpoint-Security-Microsoft-Defender-Firewall/blob/d6ebfcbeba4fc85f1e54e3d0171965a37a32fbb2/Lab8.pdf)
 
+---
 
 # Intune Compliance & Conditional Access Enforcement
 
@@ -140,13 +148,16 @@ Validated that temporary local administrator access could be activated on an app
 
 [Technical Documentation (PDF)](https://github.com/guyleonchen/Lab-7-Intune-Compliance-Conditional-Access-Enforcement/blob/daf397f6f2958cc17f375ef1aa85997aee7baa1f/Lab7-Intune%20-Compliance%20%26%20Conditional%20Access%20Enforcement.pdf)
 
+---
 
 # Microsoft 365 & Entra ID Configuration
 - Created a new **tenant**, added **users**, and assigned **licenses**  
 - Configured **Multi-factor authentication (MFA)** with Microsoft Authenticator  
-- Applied **least privilege roles** (Helpdesk Admin instead of Global Admin)  
+- Applied **least privilege roles** (Helpdesk Admin instead of Global Admin)
 
 [Technical Documentation (PDF)](https://github.com/guyleonchen/Labs-1---6/blob/c09ac7773c787b297dc067a4709663b4542f80a9/Lab1-M365-Tenant-MFA-Evidence-Final.pdf)
+
+---
 
 # Intune Device Enrollment & Compliance
 - Enrolled **VMware Virtual Machine (VM)** into **Intune** via **Microsoft Entra ID**  
@@ -155,12 +166,16 @@ Validated that temporary local administrator access could be activated on an app
 
  [Technical Documentation (PDF](https://github.com/guyleonchen/Labs-1---6/blob/c09ac7773c787b297dc067a4709663b4542f80a9/Lab2-Intune-Enrollment-Policy-Evidence-Final.pdf)
 
+ ---
+ 
 # Windows Autopilot Deployment
 - Configured **Windows Autopilot** for Out-of-Box Experience (OOBE)  
 - Enforced **Multi-factor authentication (MFA)** and **Windows Hello for Business** during setup  
 - Provisioned devices with **standard user accounts** by default
   
 [Technical Documentation (PDF)](https://github.com/guyleonchen/Labs-1---6/blob/c09ac7773c787b297dc067a4709663b4542f80a9/Lab3A-Cloud-DeviceMgmt-Autopilot-Intune-EntraID-Evidence-Final.pdf)
+
+---
 
 # Active Directory Domain Services Deployment
 - Installed and configured **Active Directory Domain Services (AD DS)** on a Windows Server **Virtual Machine (VM)**  
@@ -169,13 +184,16 @@ Validated that temporary local administrator access could be activated on an app
 
 [Technical Documentation (PDF)](https://github.com/guyleonchen/Labs-1---6/blob/c09ac7773c787b297dc067a4709663b4542f80a9/Lab3B-Local-DeviceMgmt-VMware-ADDS-lab.local-Evidence-Final.pdf)
 
+---
+
 # Active Directory User Lifecycle & RBAC 
 - Created **users** and **groups**, reset **passwords**, and tested **logins**  
 - Applied **password complexity rules** with Group Policy  
 - Demonstrated **Role-Based Access Control (RBAC)** through AD accounts  
 
-
 [Technical Documentation (PDF)](https://github.com/guyleonchen/Labs-1---6/blob/22829c4f34d728f31d2db6d87e114f517004f34b/Lab4-AD-Lifecycle-Summary-Final.pdf)
+
+---
 
 # Ticketing & Incident Workflow
 - Created and closed **tickets** in Freshservice/Jira  
@@ -183,6 +201,8 @@ Validated that temporary local administrator access could be activated on an app
 - Simulated and resolved **Windows issues** with **Event Viewer**
   
 [Technical Documentation (PDF)](https://github.com/guyleonchen/Labs-1---6/blob/22829c4f34d728f31d2db6d87e114f517004f34b/Lab5-Ticketing-Windows-Troubleshooting-Summary-Final.pdf)
+
+---
 
 # Networking & Remote Support
 - Ran `ping`, `tracert`, and `ipconfig` for **network troubleshooting**  
