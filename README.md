@@ -102,4 +102,4 @@ Configured ASR rules through Intune Endpoint Security to reduce credential theft
 
 ## Career Direction
 
-I am building on my IT support foundation toward roles in endpoint administration, Microsoft 365 administration and identity and access management. My focus is applying secure, supportable Microsoft technologies in real operational environments and documenting how each solution is configured and validated.
+I am building on my IT support foundation toward Microsoft 365 and endpoint administration roles, with a longer-term focus on identity and access management. I am developing deeper capability across Exchange Online, Microsoft Teams, Entra ID, Intune, Conditional Access and automation through workplace experience and independent labs, with an emphasis on secure administration, least privilege and clear technical documentation.
