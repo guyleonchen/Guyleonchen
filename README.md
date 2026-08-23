@@ -14,7 +14,6 @@ My workplace experience includes:
 
 - Provide Level 1 and Level 2 support across Windows, macOS and iPadOS environments, troubleshooting software, accounts, printing, networking and classroom technology.
 - Administer Microsoft 365 services, including user access, shared mailboxes, distribution groups, Outlook, Teams, OneDrive and SharePoint.
-- Manage Microsoft Teams Phone configuration, including telephone-number assignment, dial plans and voice-routing policies.
 - Investigate email-delivery issues using Exchange Online message tracing, including analysing approximately 900 bulk messages and identifying failed recipients.
 - Administer identities and Active Directory security-group memberships, including account management, password resets and restoring Adobe licensing, printer and resource access by assigning the appropriate groups.
 - Administer Microsoft Entra ID group memberships used to assign access, licences and cloud-based policies.
