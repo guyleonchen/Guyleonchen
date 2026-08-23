@@ -2,7 +2,7 @@
 
 ## IT Support | Microsoft 365 | Endpoint Management | Identity & Security
 
-Sydney-based IT support professional with hands-on experience supporting Windows, macOS and iPadOS environments and administering Microsoft 365 services. I am developing toward endpoint, Microsoft 365 and identity administration, supported by practical workplace experience and independently built Microsoft lab projects.
+Sydney-based IT support professional with hands-on experience supporting Windows, macOS and iPadOS environments and administering Microsoft 365, Active Directory, Microsoft Entra ID and Teams Phone. I am progressing toward Microsoft 365, endpoint and identity administration roles, combining practical workplace experience with independently built Intune, Conditional Access, PIM and endpoint-security labs.
 
 [LinkedIn](https://www.linkedin.com/in/guy-cheneval-0646b0103) · [Email](mailto:guyleonchen@gmail.com) · Sydney, Australia
 
