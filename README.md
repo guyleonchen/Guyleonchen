@@ -21,7 +21,7 @@ My workplace experience includes:
 - Prepare and deploy Windows devices through imaging, Active Directory domain joining, application installation and post-deployment validation.
 - Enrol and support Apple devices through Jamf, resolving configuration-profile, certificate, Keychain, Wi-Fi and application issues.
 - Troubleshoot network connectivity using testing equipment, VLAN and switch-port information, patch-panel tracing and structured cabling.
-- Monitor and investigate security alerts using Microsoft Defender, Proofpoin, escalating confirmed or suspicious activity to the appropriate teams.
+- Monitor and investigate security alerts using Microsoft Defender, Proofpoint, escalating confirmed or suspicious activity to the appropriate teams.
 - Built a Microsoft Power Automate workflow that captured Microsoft Forms submissions, mapped the submitted information and automatically created help-desk tickets, streamlining the walk-in support process.
 - Document technical procedures and troubleshooting outcomes as reusable knowledge-base articles, support guides and operational checklists covering device imaging, Microsoft Teams administration, networking, Outlook and Apple device support.
 
