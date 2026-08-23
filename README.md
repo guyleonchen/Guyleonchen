@@ -29,14 +29,14 @@ My workplace experience includes:
 
 ## Core Skills
 
-| Area | Technologies and experience |
-|---|---|
-| Microsoft 365 | Microsoft 365 admin, Exchange message trace, Teams administration, Teams Phone, Outlook, OneDrive, SharePoint |
-| Identity | Active Directory, Microsoft Entra ID, security groups, MFA, Conditional Access, RBAC, PIM |
-| Endpoint management | Microsoft Intune, compliance policies, application deployment, Autopilot, BYOD and MAM |
-| Endpoint security | Microsoft Defender, Attack Surface Reduction, Defender Firewall, security validation |
-| Automation | Microsoft Power Automate; foundational PowerShell and Microsoft Teams PowerShell |
-| Support | Windows, macOS, iPadOS, Jamf, ticketing, Event Viewer and network troubleshooting |
+| Area | Technologies and capabilities | Experience basis |
+|---|---|---|
+| Microsoft 365 | Microsoft 365 administration and support, Exchange Online message trace, Teams administration, Teams Phone, Outlook, OneDrive and SharePoint | Workplace |
+| Identity and access | Active Directory and Microsoft Entra ID account administration, security-group membership and access troubleshooting; MFA, Conditional Access, RBAC and PIM | Workplace administration + independent labs |
+| Endpoint management | Windows deployment and Jamf support; Microsoft Intune enrolment, compliance policies, Win32 application deployment, Autopilot, BYOD and MAM | Workplace support + independent labs |
+| Endpoint security | Microsoft Defender alert investigation; Intune-managed Attack Surface Reduction and Defender Firewall policies with security validation | Workplace investigation + independent labs |
+| Automation and scripting | Microsoft Power Automate workflow development; foundational PowerShell and Microsoft Teams PowerShell | Workplace automation + foundational scripting |
+| Technical support | Windows, macOS and iPadOS support, Jamf, ticketing, Event Viewer, network troubleshooting and technical documentation | Workplace |
 
 ---
 
