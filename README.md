@@ -45,19 +45,19 @@ My workplace experience includes:
 
 Designed and validated a least-privilege solution that provides temporary local administrator access only on approved devices. The design uses PIM-eligible group membership, MFA, approval, justification, a one-hour activation window and an Intune Account Protection policy.
 
-[View technical documentation](https://github.com/guyleonchen/Zero-Trust-Local-Admin-Access-with-Entra-PIM-and-Intune-Account-Protection/blob/af973dac41b409924c32780d46ccf89b3eac1516/Lab%2014%20%E2%80%93%20Zero%20Trust%20Local%20Admin%20Access%20with%20Entra%20PIM%20and%20Intune%20Account%20Protection.pdf)
+[View technical documentation](https://github.com/guyleonchen/Entra-PIM-Intune-Local-Admin-Access/blob/af973dac41b409924c32780d46ccf89b3eac1516/Lab%2014%20%E2%80%93%20Zero%20Trust%20Local%20Admin%20Access%20with%20Entra%20PIM%20and%20Intune%20Account%20Protection.pdf)
 
 ### Microsoft Entra PIM Just-in-Time Administration
 
 Configured eligible rather than permanent Global Administrator access. Required MFA, justification and approval; applied time-bound activation; enabled notifications; and validated the full request, approval, activation and automatic-expiry lifecycle.
 
-[View technical documentation](https://github.com/guyleonchen/-Microsoft-Entra-PIM-Just-in-Time-Administration/blob/77b8cd3ea82bcefc5ec538f4cce5a28b7176de55/Lab%2013%20-%20Microsoft%20Entra%20PIM%20Just-in-Time%20Administration..pdf)
+[View technical documentation](https://github.com/guyleonchen/Entra-PIM-Just-in-Time-Administration/blob/77b8cd3ea82bcefc5ec538f4cce5a28b7176de55/Lab%2013%20-%20Microsoft%20Entra%20PIM%20Just-in-Time%20Administration..pdf)
 
 ### Zero Trust BYOD with MAM and Conditional Access
 
 Protected organisational data in Outlook on an unmanaged iPhone using Intune App Protection Policies and Conditional Access. Validated managed-app access, PIN enforcement, browser blocking and restrictions on copy/paste and data transfer.
 
-[View technical documentation](https://github.com/guyleonchen/Zero-Trust-BYOD-MAM-Conditional-Access-Enforcement-/blob/83cc92c97b2558eff910cba3d5781ae110ce9fe1/Lab12%20Zero%20Trust%20BYOD%20%28MAM%20%2B%20Conditional%20Access%20Enforcement%29.pdf)
+[View technical documentation](https://github.com/guyleonchen/Zero-Trust-BYOD-MAM-Conditional-Access/blob/83cc92c97b2558eff910cba3d5781ae110ce9fe1/Lab12%20Zero%20Trust%20BYOD%20%28MAM%20%2B%20Conditional%20Access%20Enforcement%29.pdf)
 
 ### Conditional Access: Location and Session Controls
 
@@ -69,13 +69,13 @@ Built Microsoft Entra Conditional Access policies for location-based access, MFA
 
 Packaged Google Chrome Enterprise as an `.intunewin` application, configured silent installation, requirements and MSI detection rules, assigned it to managed devices and validated the deployment through Intune reporting and endpoint checks.
 
-[View technical documentation](https://github.com/guyleonchen/Lab-10-Deploying-a-Win32-Application-Google-Chrome-Using-Microsoft-Intune-/blob/82fcec644f147670a92d0192bf138451dfc72add/Lab10%20Deploying%20a%20Win32%20Application%20%28Google%20Chrome%29%20Using%20Microsoft%20Intune.pdf)
+[View technical documentation](https://github.com/guyleonchen/Intune-Win32-Application-Deployment/blob/82fcec644f147670a92d0192bf138451dfc72add/Lab10%20Deploying%20a%20Win32%20Application%20%28Google%20Chrome%29%20Using%20Microsoft%20Intune.pdf)
 
 ### Microsoft Defender Attack Surface Reduction
 
 Configured ASR rules through Intune Endpoint Security to reduce credential theft and Office-based attack paths. Verified policy deployment using PowerShell and Defender telemetry, then tested credential-dumping protection using Sysinternals ProcDump.
 
-[View technical documentation](https://github.com/guyleonchen/-Endpoint-Security-Microsoft-Defender-Attack-Surface-Reduction-ASR-/blob/e5247d50e3c12a9e8da63c479fef0ba5045b80e6/Lab09%20Intune%20Attack%20Surface%20Reduction.pdf)
+[View technical documentation](https://github.com/guyleonchen/Intune-Defender-Attack-Surface-Reduction/blob/e5247d50e3c12a9e8da63c479fef0ba5045b80e6/Lab09%20Intune%20Attack%20Surface%20Reduction.pdf)
 
 ---
 
