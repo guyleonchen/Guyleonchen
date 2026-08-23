@@ -12,17 +12,18 @@ Sydney-based IT support professional with hands-on experience supporting Windows
 
 My workplace experience includes:
 
-- Providing Level 1 and Level 2 support across Windows, macOS and iPadOS
-- Troubleshooting Microsoft 365 services including Outlook, Teams, OneDrive and SharePoint
-- Managing Active Directory users, passwords and security-group membership
-- Managing Microsoft Entra ID cloud-group membership to control access to services
-- Diagnosing application-licensing issues by comparing user accounts and assigning the appropriate Active Directory licensing groups
-- Administering Microsoft Teams Phone settings, including telephone numbers, dial plans and voice-routing policies
-- Using Exchange message trace to investigate email delivery at scale
-- Building Power Automate workflows that convert Microsoft Forms submissions into help-desk tickets
-- Imaging Windows devices, joining them to Active Directory and installing required applications
-- Supporting Apple devices through Jamf
-- Troubleshooting network connectivity using physical testing, VLAN information and switch-port patching
+- Provide Level 1 and Level 2 technical support across Windows, macOS and iPadOS environments, resolving hardware, software, account, printing, network and classroom-technology issues.
+- Administer Microsoft 365 services, including user access, shared mailboxes, distribution groups, Outlook, Teams, OneDrive and SharePoint support.
+- Perform identity and access administration across Active Directory and Microsoft Entra ID, including account management, password resets, security-group membership and access troubleshooting.
+- Diagnose Adobe licensing, application-access and printing issues by comparing user accounts and Active Directory group memberships, then assigning the appropriate licensing or printer-access groups.
+- Administer Microsoft Teams Phone configuration, including telephone-number assignments, tenant dial plans and voice-routing policies for domestic and external calling.
+- Investigate email-delivery issues using Exchange Online message trace, including analysing a bulk distribution of approximately 900 messages and identifying unsuccessful deliveries.
+- Prepare and deploy Windows devices through PXE imaging, Active Directory domain joining, application installation and post-deployment validation.
+- Enrol and support Apple devices through Jamf, resolving configuration-profile, certificate, Keychain, Wi-Fi and application issues.
+- Troubleshoot network connectivity using Fluke testing equipment, VLAN and switch-port information, patch-panel tracing and structured cabling.
+- Monitor and investigate security alerts using Microsoft Defender, Proofpoint and CrowdStrike, escalating confirmed or suspicious activity to the appropriate security teams.
+- Built a Microsoft Power Automate workflow that captured Microsoft Forms submissions, mapped the submitted information and automatically created help-desk tickets, streamlining the walk-in support process.
+- Document technical procedures and troubleshooting outcomes as reusable knowledge-base articles, support guides and operational checklists covering device imaging, Microsoft Teams administration, networking, Outlook and Apple device support.
 
 > Workplace experience and personal lab work are presented separately. The projects below were built in an independent lab environment and do not contain employer information.
 
