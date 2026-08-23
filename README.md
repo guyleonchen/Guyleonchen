@@ -18,10 +18,10 @@ My workplace experience includes:
 - Diagnose Adobe licensing, application-access and printing issues by comparing user accounts and Active Directory group memberships, then assigning the appropriate licensing or printer-access groups.
 - Administer Microsoft Teams Phone configuration, including telephone-number assignments, tenant dial plans and voice-routing policies for domestic and external calling.
 - Investigate email-delivery issues using Exchange Online message trace, including analysing a bulk distribution of approximately 900 messages and identifying unsuccessful deliveries.
-- Prepare and deploy Windows devices through PXE imaging, Active Directory domain joining, application installation and post-deployment validation.
+- Prepare and deploy Windows devices through imaging, Active Directory domain joining, application installation and post-deployment validation.
 - Enrol and support Apple devices through Jamf, resolving configuration-profile, certificate, Keychain, Wi-Fi and application issues.
-- Troubleshoot network connectivity using Fluke testing equipment, VLAN and switch-port information, patch-panel tracing and structured cabling.
-- Monitor and investigate security alerts using Microsoft Defender, Proofpoint and CrowdStrike, escalating confirmed or suspicious activity to the appropriate security teams.
+- Troubleshoot network connectivity using testing equipment, VLAN and switch-port information, patch-panel tracing and structured cabling.
+- Monitor and investigate security alerts using Microsoft Defender, Proofpoin, escalating confirmed or suspicious activity to the appropriate teams.
 - Built a Microsoft Power Automate workflow that captured Microsoft Forms submissions, mapped the submitted information and automatically created help-desk tickets, streamlining the walk-in support process.
 - Document technical procedures and troubleshooting outcomes as reusable knowledge-base articles, support guides and operational checklists covering device imaging, Microsoft Teams administration, networking, Outlook and Apple device support.
 
